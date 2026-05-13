@@ -1,0 +1,144 @@
+@charset "UTF-8";
+
+/* ---------------------------------------
+  reset
+--------------------------------------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+
+/* ---------------------------------------
+  body
+--------------------------------------- */
+body {
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.0;
+}
+.back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  z-index: 1000;
+}
+
+/* ---------------------------------------
+  layout
+--------------------------------------- */
+.container {
+  width: min(92%, 960px);
+  margin: 0 auto;
+}
+
+
+/* ---------------------------------------
+  header
+--------------------------------------- */
+.header h1 {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 50vh;
+  margin-bottom: 30px;
+  padding-top: 100px;
+  background: url(../img/00.webp) no-repeat center center;
+  background-size: cover;
+  color: #fff;
+}
+.lead {
+  width: 960px;
+  margin: 0 auto;
+  padding: 0 7em;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+@media screen and (max-width: 767px) {
+  .lead {
+    width: 100%;
+    padding: 0 2em;
+  }
+}
+
+/* ---------------------------------------
+  main
+--------------------------------------- */
+.main {
+  padding-top: 60px;
+}
+.attract {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+.attract > img {
+  width: 40%;
+}
+.attract:nth-last-of-type(even) {
+  flex-direction: row-reverse;
+}
+
+@media screen and (max-width: 767px) {
+  .attract {
+    display: block;
+  }
+  .attract > img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+/* ------------ text_block ------------ */
+.text_block h2 {
+  margin-bottom: 20px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #66a2f2;
+  color: #cd4914;
+}
+.text_block p {
+  margin-bottom: 20px;
+  line-height: 1.7;
+  text-align: justify;
+}
+.text_block dl {
+  padding: 2em;
+  background-color: #e4f4f7;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+  .text_block dt {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .text_block dd {
+    margin-bottom: 10px;
+  }
+
+
+/* ---------------------------------------
+  footer
+--------------------------------------- */
+.footer {
+  padding: 20px 0;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+}

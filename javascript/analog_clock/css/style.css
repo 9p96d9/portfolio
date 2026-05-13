@@ -1,0 +1,171 @@
+@charset "UTF-8";
+
+/* --------------------------------
+  reset
+-------------------------------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+html {
+  font-size: 100%;
+}
+
+
+/* --------------------------------
+  body
+-------------------------------- */
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  background-color: #fff;
+  color: #333;
+  font-size: 1.0rem;
+  font-family: sans-serif;
+  line-height: 1.0;
+}
+
+
+/* --------------------------------
+  header
+-------------------------------- */
+.header {
+  padding: 20px 0;
+  background-color: #ebe4b1;
+  text-align: center;
+  line-height: 1.8;
+}
+  .header > h1 {
+    font-size: 1.5rem;
+  }
+  .header > h1::first-line {
+    font-size: 1.125rem;
+  }
+  .btn {
+    display: inline-block;
+    width: 100%;
+    margin-top: 10px;
+    border: #fff;
+  }
+  .btn a {
+    padding: 6px 20px;
+    border: 2px solid #8f8851;
+    color: #8f8851;
+    font-weight: 700;
+    transition: all .3s;
+  }
+  .btn a:hover {
+    padding: 6px 20px;
+    background-color: #fff;
+    color: #8f8851;
+  }
+
+
+/* --------------------------------
+  footer
+-------------------------------- */
+.footer {
+  padding: 20px 0;
+  background-color: #ebe4b1;
+  text-align: center;
+  line-height: 1.0;
+}
+
+
+/* --------------------------------
+  main
+-------------------------------- */
+.container {
+  width: min(90%, 420px);
+  margin: 40px auto;
+}
+  h2 {
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+/* ----------- clock ----------- */
+.edge-clock {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  margin: 0 auto;
+  border: 8px outset rgba(143, 165, 186, 0.8);
+  border-radius: 50%;
+}
+  .clock-hour, .clock-min, .clock-sec {
+    position: absolute;
+    left: 50%;
+    transform-origin: bottom;
+  }
+    .clock-hour {
+      width: 6px;
+      height: 38%;
+      background-color: black;
+      border-radius: 6px;
+      top: 12%;
+    }
+    .clock-min {
+      width: 3px;
+      height: 40%;
+      background-color: black;
+      border-radius: 3px;
+      top: 10%;
+    }
+    .clock-sec {
+      width: 2px;
+      height: 45%;
+      background-color: rgb(255, 0, 0);
+      top: 5%;
+    }
+.clock-12, .clock-3, .clock-6, .clock-9 {
+  position: absolute;
+  font-size: 1.5rem;
+  font-family: serif;
+  font-weight: bold;
+}
+.clock-12 {
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.clock-3 {
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+}
+.clock-6 {
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.clock-9 {
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+}
+
+#clock {
+  padding: 16px 30px;
+  background-color: #333;
+  border: 3px solid #aaa;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 2.6rem;
+  font-weight: bold;
+  letter-spacing: 0.1rem;
+  text-align: center;
+}

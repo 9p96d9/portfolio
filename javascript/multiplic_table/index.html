@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>掛け算表生成プログラム</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body onload="createTable()">
+
+<!-- ▼header -->
+<header class="header">
+  <h1>JavaScript<br>掛け算表生成プログラム</h1>
+  <p class="btn"><a href="../index.html">トップへ戻る</a></p>
+</header>
+<!-- ▲header -->
+
+<!-- ▼main -->
+<main class="main">
+
+  <div class="container">
+    <form id="multiplication-form">
+      <p><label for="rows">行数:</label>
+      <input type="number" id="rows" name="rows" min="1" required></p>
+      <p><label for="cols">列数:</label>
+      <input type="number" id="cols" name="cols" min="1" required></p>
+      <button type="submit">生成</button>
+    </form>
+    <div id="table-container"></div>
+  </div><!-- /.container -->
+
+</main>
+<!-- ▲main -->
+
+<!-- ▼footer -->
+<footer class="footer">
+  <p class="footer_copy"><small>&copy; 2025 Webデザインの勉強</small></p>
+</footer>
+<!-- ▲footer -->
+ 
+</body>
+</html>

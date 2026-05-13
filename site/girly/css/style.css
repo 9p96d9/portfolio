@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+/* ----------------------------------------
+  reset
+---------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+html {
+  font-size: 100%;
+}
+
+
+/* ----------------------------------------
+  body
+---------------------------------------- */
+body {
+  background-color: #fff;
+  color: #333;
+  font-size: 1.0rem;
+  font-family: Arial, sans-serif;
+  line-height: 1.0;
+}
+.back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  z-index: 1000;
+}
+
+
+/* ----------------------------------------
+  header
+---------------------------------------- */
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #fff;
+  background-image: url(../img/bg_img.webp);
+  background-repeat: no-repeat;
+  background-position: left top;
+  background-size: cover;
+  color: #fff;
+  font-family: serif;
+  font-weight: bold;
+  text-align: center;
+}
+  .header h1 {
+    margin-bottom: 20px;
+    font-size: 3.125rem;
+  }
+  .header p {
+    font-size: 1.25rem;
+  }
+
+@media screen and (max-width: 767px) {
+  .header h1 {
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+  }
+  .header p {
+    font-size: 1.0rem;
+  }
+}

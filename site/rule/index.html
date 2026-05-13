@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTMLコーディングルール</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- <a href="../index.html"><img src="../../img/back.svg" alt="" class="back"></a> -->
+<!-- ▼header -->
+<header class="header">
+  <h1>HTML<br>コーディングルール</h1>
+  <p class="btn"><a href="../index.html">トップへ戻る</a></p>
+</header>
+<!-- ▲header -->
+
+<!-- ▼main -->
+<main class="main">
+
+  <div class="container">
+    <h2>HTMLコーディングルール</h2>
+
+    <div class="wrapper">
+      <ol class="list">
+        <li>body内を「header」「main」「footer」要素に分割</li>
+        <li>「header」要素内には、必ず「h1」要素を配置</li>
+        <li>「nav」要素は、「header」要素内に配置
+          ※例外あり
+        </li>
+        <li>「main」要素内は、「section」要素に分割
+          ※直下に見出し要素が必須
+        </li>
+        <li>「main」要素内で見出し要素が配置できない場合は、「div」要素で分割
+        </li>
+        <li>コメントを適切に設定</li>
+        <li>クラス名は、シンプルな命名規則にする</li>
+        <li>div要素の終了タグには、必ずコメントの閉じも記述する</li>
+        <li>section要素の開始タグの前に、必ずコメントも記述する</li>
+        <li>ブログ形式のレイアウトのみ、「aside」「article」要素を記述</li>
+      </ol>
+      <img src="img/html.webp" alt="">
+    </div><!-- /.wrapper -->
+
+  </div><!-- /.container -->
+
+</main>
+<!-- ▲main -->
+
+<!-- ▼footer -->
+<footer class="footer">
+  <p id="update">制作日：2024年12月20日</p>
+</footer>
+<!-- ▲footer -->
+ 
+</body>
+</html>

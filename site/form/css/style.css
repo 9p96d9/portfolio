@@ -1,0 +1,311 @@
+@charset "UTF-8";
+
+/* ----------------------------------------
+  reset
+---------------------------------------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* ----------------------------------------
+  body
+---------------------------------------- */
+body {
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  font-family:
+    "Josefin Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.0;
+}
+.back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  z-index: 1000;
+}
+
+
+/* ----------------------------------------
+  layout（共通）
+---------------------------------------- */
+.container {
+  width: min(92%, 960px);
+  margin: 0 auto;
+}
+.sec_block {
+  padding: 80px 0;
+}
+h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+}
+
+
+/* ----------------------------------------
+  header
+---------------------------------------- */
+.header > .container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 40px 0 30px;
+}
+  h1 {
+    width: fit-content;
+    margin-right: auto;
+    font-weight: 600;
+    font-size: 38px;
+  }
+
+@media screen and (max-width: 767px) {
+  .header > .container {
+    display: block;
+    padding: 20px 0;
+    text-align: center;
+  }
+  h1 {
+    width: fit-content;
+    margin: 0 auto;
+    font-weight: 600;
+    font-size: 38px;
+  }
+}
+
+
+/* ----------------------------------------
+  nav
+---------------------------------------- */
+.gnav > ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+  .gnav li {
+    font-size: 16px;
+  }
+  .gnav li a {
+    display: block;
+    padding: 20px 20px 16px;
+    transition: .3s;
+  }
+    .gnav li:last-child a {
+      background-color: #000;
+      color: #fff;
+    }
+    .gnav li a:hover {
+      opacity: 0.5;
+    }
+
+
+/* ----------------------------------------
+  main_visual
+---------------------------------------- */
+.main_visual {
+  margin-bottom: 80px;
+}
+  .main_visual img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+  }
+
+@media screen and (max-width: 767px) {
+  .main_visual {
+    margin-bottom: 30px;
+  }
+  .sec_block {
+    padding: 20px 0;
+  }
+}
+
+
+/* ----------------------------------------
+  about
+---------------------------------------- */
+#about ul {
+  margin-bottom: 16px;
+  padding-left: 5.0rem;
+  list-style: disc;
+  font-size: 18px;
+}
+  #about ul li, #about p {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+@media screen and (max-width: 767px) {
+  #about ul {
+    padding-left: 2.0rem;
+  }
+  #about ul li, #about p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+}
+
+
+/* ----------------------------------------
+  works
+---------------------------------------- */
+#works ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+  #works ul li {
+    width: 100%;
+  }
+
+@media screen and (max-width: 767px) {
+  #works ul {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+  }
+}
+
+
+/* ----------------------------------------
+  news
+---------------------------------------- */
+#news dl {
+  display: grid;
+  grid-template-columns: 8.0rem auto;
+  border-top: 1px solid #aaa;
+}
+  #news dt {
+    padding-top: 6px;
+    padding-left: 1.0rem;
+    border-bottom: 1px solid #aaa;
+    line-height: 2.4;
+    font-weight: 700;
+  }
+  #news dd {
+    padding-top: 6px;
+    border-bottom: 1px solid #aaa;
+    line-height: 2.4;
+  }
+
+@media screen and (max-width: 767px) {
+  #news dl {
+    display: block;
+  }
+    #news dt {
+      padding-top: 6px;
+      padding-left: 1.0rem;
+      border-bottom: 0;
+      line-height: 1.4;
+    }
+    #news dd {
+      margin-bottom: 10px;
+      padding: 6px 0 6px 1.0rem;
+      border-bottom: 1px solid #aaa;
+      line-height: 1.4;
+    }
+}
+
+
+/* ----------------------------------------
+  contact
+---------------------------------------- */
+#contact p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+#contact dl {
+  display: grid;
+  grid-template-columns: 10rem auto;
+  margin-bottom: 20px;
+  position: relative;
+}
+#contact dl::before {
+  content: '※は必須項目';
+  position: absolute;
+  top: -30px;
+  left: 0;
+  color: #f00;
+  font-size: 12px;
+}
+  #contact dt {
+    position: relative;
+    padding-left: 1em;
+  }
+  #contact dt::before {
+    content: '※';
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: #f00;
+    font-size: 12px;
+  }
+  #contact dd {
+    margin-bottom: 10px;
+  }
+    #contact dd input,
+    #contact dd textarea {
+      width: 100%;
+      border: solid 1px #aaa;
+      padding: 10px;
+    }
+    #contact dd textarea {
+      height: 160px;
+    }
+  #contact .button {
+    text-align: center;
+  }
+    #contact .button input {
+      border: solid 1px #24292e;
+      width: 200px;
+      background-color: #24292e;
+      color: #fff;
+      padding: 15px 0;
+      transition: .3s;
+    }
+    #contact .button input:hover {
+      background: #fff;
+      color: #24292e;
+    }
+
+@media screen and (max-width: 767px) {
+  #contact p {
+    margin-bottom: 40px;
+  }
+  #contact dl {
+    display: block;
+  }
+  #contact dt {
+    margin-bottom: 4px;
+  }
+}
+
+
+/* ----------------------------------------
+  footer
+---------------------------------------- */
+.footer {
+  padding: 0 0 20px;
+}
+  .footer p {
+    font-size: 14px;
+    text-align: center;
+  }

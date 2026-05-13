@@ -1,0 +1,238 @@
+@charset "UTF-8";
+
+/* -------------------------------------------
+  reset
+------------------------------------------- */
+*, *::before, *::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+
+/* -------------------------------------------
+  body
+------------------------------------------- */
+body {
+  background-color: #fff;
+  color: #333;
+  font-size: 1.0rem;
+  font-family: "Montserrat", "Noto Sans JP", sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+.back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  z-index: 1000;
+}
+
+
+/* -------------------------------------------
+  layout
+------------------------------------------- */
+.container {
+  width: min(90%, 1240px);
+  margin: 0 auto;
+}
+
+
+/* -------------------------------------------
+  header
+------------------------------------------- */
+.header {
+  width: 100%;
+  height: auto;
+  padding: 30px 0 50px;
+  text-align: center;
+}
+  header > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+    .header h1 {
+      color: #0f9969;
+      font-size: 44px;
+      font-weight: 700;
+    }
+
+@media screen and (max-width: 767px) {
+  header > .container {
+    display: block;
+  }
+}
+
+
+/* -------------------------------------------
+  nav
+------------------------------------------- */
+.gnav > ul {
+  display: flex;
+  justify-content: center;
+}
+  .gnav li {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+  .gnav li > a {
+    display: block;
+    padding: 6px 16px;
+  }
+  .gnav li > a:hover, .current {
+    background-color: #0f9969;
+    color: #fff;
+  }
+
+@media screen and (max-width: 767px) {
+  header > .container {
+    display: block;
+  }
+  .gnav > ul li:first-child {
+    display: none;
+  }
+  .gnav li > a {
+    padding: 6px 10px;
+  }
+}
+
+
+/* -------------------------------------------
+  main
+------------------------------------------- */
+.main {
+  margin-bottom: 70px;
+}
+  .hero > .container {
+    display: flex;
+    gap: 40px;
+  }
+
+/* ---------- description ---------- */
+.description {
+  width: 42%;
+}
+  .description h2 {
+    font-size: 44px;
+    font-family: serif;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 25px;
+  }
+  .description p {
+    font-size: 18px;
+    margin-bottom: 35px;
+  }
+  /* CTA */
+  .cta {
+    display: flex;
+  }
+  .cta li a {
+    display: inline-block;
+    padding: 8px 26px;
+    border: 2px solid #076343;
+    border-radius: 50px;
+    font-weight: 600;
+    text-align: center;
+    transition-duration: .3s;
+  }
+    .cta li:first-child a {
+      background-color: #076343;
+      color: #fff;
+      margin: 0 15px 10px 0;
+    }
+    .cta li:first-child a:hover {
+      background-color: #0f9969;
+      border: 2px solid #0f9969;
+      color: #fff;
+    }
+    .cta a:last-child:hover {
+      background-color: #fff;
+      border: 2px solid #fff;
+      color: #222222;
+      box-shadow: 0 0 10px #21212160;
+    }
+
+/* ---------- main_visual ---------- */
+.main_visual {
+  width: 78%;
+  margin-right: -20%;
+}
+  .main_visual > img {
+    width: 100%;
+    height: 70vh;
+    object-fit: cover;
+    object-position: left bottom;
+  }
+
+@media screen and (max-width: 767px) {
+  .main {
+    margin-bottom: 30px;
+  }
+  .hero > .container {
+    display: block;
+  }
+  .description {
+    width: 100%;
+  }
+  .main_visual {
+    width: 100%;
+    margin-right: 0;
+  }
+  .main_visual > img {
+    width: 100%;
+    height: 40vh;
+  }
+  .cta {
+    display: block;
+  }
+  .cta li a {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 0;
+    font-weight: 600;
+    transition-duration: .3s;
+  }
+}
+
+
+/* -------------------------------------------
+  footer
+------------------------------------------- */
+.footer ul {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+  .footer li > a {
+    display: block;
+    padding: 2px 16px 0;
+    border-bottom: 2px solid transparent;
+    color: #0f9969;
+  }
+  .footer li > a:hover {
+    border-bottom: 2px solid #0f9969;
+  }
+  .copy {
+    margin-bottom: 20px;
+    text-align: center;
+  }

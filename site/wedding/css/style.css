@@ -1,0 +1,461 @@
+@charset "UTF-8";
+
+/* ------------------------------------------
+  reset
+------------------------------------------ */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+html, body {
+  overflow-x: hidden;
+}
+html {
+  font-size: 100%;
+}
+
+
+/* ------------------------------------------
+  body
+------------------------------------------ */
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  color: #333;
+  font-size: 16px;
+  font-family: 'Josefin Sans', 'Sawarabi Mincho', serif;
+  line-height: 1.0;
+}
+.back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  z-index: 1000;
+}
+
+
+/* ------------------------------------------
+  page内リンク
+------------------------------------------ */
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* ------------------------------------------
+  header
+------------------------------------------ */
+.header {
+  position: relative;
+  height: 100vh;
+  background-image: url(../img/bg.webp);
+  background-repeat: no-repeat;
+  background-position:  center center;
+  background-size: cover;
+}
+  .header h1 {
+    position: absolute;
+    top: 24%;
+    left: 40px;
+    padding-left: 60px;
+    color: #fff;
+    font-size: 3.0rem;
+    font-weight: 500;
+    text-align: left;
+    line-height: 20px;
+    white-space: pre-line;
+  }
+  .header h1 > span {
+    display: block;
+    font-size: 1.675rem;
+  }
+
+@media screen and (max-width: 767px) {
+  .header {
+    height: 70vh;
+    background-position: 66% top;
+  }
+  .header h1 {
+    top: 12%;
+    left: 0;
+    padding-left: 20px;
+    font-size: 2.0rem;
+    line-height: 16px;
+  }
+  .header h1 > span {
+    display: block;
+    font-size: 1.45rem;
+  }
+}
+
+
+/* ------------------------------------------
+  nav
+------------------------------------------ */
+.gnav {
+  display: grid;
+  place-content: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 900;
+  width: 100%;
+  max-width: 50vw;
+  height: 100vh;
+  padding: 20px;
+  background-color: rgba(9, 116, 112, 0.8);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(100%);
+  transition-property: all;
+  transition-duration: .2s;
+}
+  .gnav a {
+    display: block;
+    padding-block: 20px;
+    color: #fff;
+    font-size: 24px;
+  }
+
+@media screen and (max-width: 767px) {
+  .gnav {
+    max-width: 100vw;
+  }
+}
+
+/* -------------- hamburger -------------- */
+#hmb {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  width: 54px;
+  height: 46px;
+  padding: 8px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 3px;
+  cursor: pointer;
+  z-index: 1000;
+}
+  #hmb span {
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #000;
+    position: absolute;
+    transition: .2s;
+  }
+    #hmb span:nth-of-type(1) {top: 10px;}
+    #hmb span:nth-of-type(2) {top: 22px;}
+    #hmb span:nth-of-type(3) {bottom: 10px;}
+
+@media screen and (max-width: 767px) {
+  #hmb {
+    top: 10px;
+    right: 10px;
+  }
+}
+
+
+/* -------------- event -------------- */
+.active #hmb span:nth-of-type(1) {
+  top: 50%;
+  transform: rotate(45deg);
+}
+.active #hmb span:nth-of-type(2) {
+  opacity: 0;
+}
+.active #hmb span:nth-of-type(3) {
+  top: 50%;
+  transform: rotate(-45deg);
+}
+.active .gnav {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+#mask {
+  display: none;
+  transition: all .5s;
+}
+.active #mask {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  opacity: .1;
+  z-index: 100;
+  cursor: pointer;
+}
+
+
+/* ------------------------------------------
+  main
+------------------------------------------ */
+.container {
+  width: min(88%, 1024px);
+  margin-inline: auto;
+}
+h2 {
+  padding-block: 20px 30px;
+  font-size: 50px;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media screen and (max-width: 767px) {
+  h2 {
+    padding-block: 20px 10px;
+  }
+}
+
+
+/* --------------- message ----------------*/
+.message  {
+  padding-block: 60px;
+  text-align: center;
+}
+  .message p {
+    max-width: 700px;
+    margin-bottom: 60px;
+    margin-inline: auto;
+    padding-block: 10px;
+    line-height: 1.8;
+    text-align: justify;
+    white-space: pre-line;
+    position: relative;
+  }
+    .message p::before, .message p::after {
+      content: '';
+      width: 50px;
+      height: 50px;
+      position: absolute;
+    }
+      .message p::before {
+        border-left: solid 2px #a4a4a4;
+        border-top: solid 2px #a4a4a4;
+        top: -10px;
+        left: -30px;
+      }
+      .message p::after {
+        border-right: solid 2px #a4a4a4;
+        border-bottom: solid 2px #a4a4a4;
+        bottom: -10px;
+        right: -20px;
+      }
+  .message ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 3%;
+    margin-top: 30px;
+  }
+  .message li {
+    padding: 7px;
+    border: 1px solid #aaa;
+  }
+
+@media screen and (max-width: 767px) {
+  .message {
+    padding-block: 30px 0;
+  }
+  .message ul {
+    display: block;
+    margin-block: 10px 30px;
+  }
+    .message li {
+      margin-bottom: 16px;
+    }
+  .message p {
+    margin: 0;
+    text-align: justify;
+  }
+    .message p::before {
+      border-left: 0;
+      border-top: 0;
+    }
+    .message p::after {
+      border-right: 0;
+      border-bottom: 0;
+    }
+}
+
+
+/* --------------- date ----------------*/
+.date {
+  padding-block: 60px;
+}
+  .date_item {
+    display: grid;
+    grid-template-columns: 55% 45%;
+  }
+  .text > p {
+    margin-block: 15% 0;
+    margin-left: -80px;
+    padding-block: 50px;
+    padding-inline: 40px;
+    background-color: rgba(255, 255, 255, 0.7);
+    font-size: 40px;
+    line-height: 1.8;
+    white-space: pre-line;
+  }
+    .text span {
+      padding-inline: 10px;
+      font-size: 26px;
+    }
+
+@media screen and (max-width: 767px) {
+  .date {
+    padding-block: 0;
+  }
+  .date_item {
+    display: block;
+    background-color: #cecece;
+  }
+  .text > p {
+    margin-block: 0 20px;
+    margin-left: 0;
+    padding-block: 24px;
+    padding-left: 60px;
+    font-size: 32px;
+    line-height: 1.0;
+  }
+  .text span {
+    padding-inline: 0 10px;
+    font-size: 24px;
+  }
+}
+
+
+/* --------------- access ----------------*/
+.access {
+  padding-block: 60px;
+}
+  .access iframe{
+    width: 100%;
+    height: 400px;
+  }
+  .access p {
+    padding-block: 30px;
+    text-align: center;
+    line-height: 1.8;
+    white-space: pre-line;
+  }  
+
+@media screen and (max-width: 767px) {
+  .access {
+    padding-block: 0;
+  }
+  .access iframe{
+    height: 300px;
+  }
+  .access p {
+    padding-block: 10px;
+  }  
+}
+
+
+/* ---------------- faq -----------------*/
+.faq {
+  width: min(90%, 1024px);
+  margin-inline: auto;
+  padding-block: 60px;
+}
+  .faq dl {
+    font-family: 'Noto Sans JP', sans-serif;
+  }
+  .faq dt {
+    padding-block: 20px;
+    padding-inline: 40px;
+    background-color: #dedede;
+    border-bottom: 2px solid #fff;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .faq dd {
+    display: none;
+    padding-block: 10px 20px;
+  }
+    .faq ul {
+      padding-inline: 80px;
+      list-style: disc;
+    }
+    .faq li {
+      margin-block: 10px;
+    }
+
+@media screen and (max-width: 767px) {
+  .faq {
+    width: 100%;
+    padding-block: 20px 0;
+  }
+  .faq dt {
+    padding-block: 10px 9px;
+    padding-inline: 30px 10px;
+    text-indent: -1.0em;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .faq dd {
+    padding-block: 0 8px;
+  }
+  .faq ul {
+    padding-inline: 40px 0;
+  }
+  .faq li {
+    margin-block: 8px;
+  }
+}
+
+
+/* ------------------------------------------
+  footer
+------------------------------------------ */
+.footer {
+  padding-block: 50px;
+  background-color: #ddd;
+}
+  .footer > p {
+    font-size: 14px;
+    text-align: center;
+  }
+
+@media screen and (max-width: 767px) {
+  .footer {
+    padding-block: 10px;
+  }
+}
+
+
+/* ------------------------------------------
+  Lightbox
+------------------------------------------ */
+.lb-cancel {
+  background: url(../img/loading.gif) no-repeat;
+}
+.lb-nav a.lb-prev {
+  background: url(../img/prev.png) left 48% no-repeat;
+}
+.lb-nav a.lb-next {
+  background: url(../img/next.png) right 48% no-repeat;
+}
+.lb-data .lb-close {
+  background: url(../img/close.png) top right no-repeat;
+}

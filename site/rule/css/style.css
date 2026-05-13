@@ -1,0 +1,125 @@
+@charset "UTF-8";
+
+/* --------------------------------
+  reset
+-------------------------------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+html {
+  font-size: 100%;
+}
+
+
+/* --------------------------------
+  body
+-------------------------------- */
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  background-color: #fff;
+  color: #333;
+  font-size: 1.0rem;
+  font-family: sans-serif;
+  line-height: 1.8;
+}
+.back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  z-index: 1000;
+}
+
+
+/* --------------------------------
+  header
+-------------------------------- */
+.header {
+  padding-block: 20px;
+  background-color: #f8c5d6;
+  text-align: center;
+}
+  .header > h1 {
+    font-size: 1.5rem;
+  }
+  .header > h1::first-line {
+    font-size: 1.125rem;
+  }
+  .btn {
+    display: inline-block;
+    width: 100%;
+    margin-top: 10px;
+    border: #fff;
+  }
+  .btn a {
+    padding: 6px 20px;
+    border: 2px solid #dd5d87;
+    color: #dd5d87;
+    font-weight: 700;
+    transition: all .3s;
+  }
+  .btn a:hover {
+    padding: 6px 20px;
+    background-color: #fff;
+    color: #dd5d87;
+  }
+
+
+/* --------------------------------
+  footer
+-------------------------------- */
+.footer {
+  padding: 20px 0;
+  background-color: #f8c5d6;
+  text-align: center;
+}
+
+
+
+/* --------------------------------
+  main
+-------------------------------- */
+.container {
+  width: min(90%, 1240px);
+  margin: 50px auto;
+}
+.wrapper {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 30px;
+}
+  h2 {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .list {
+    margin-left: 1.5rem;
+  }
+  .list > li {
+    font-size: 1.0rem;
+    white-space: pre-line;
+  }
+
+@media screen and (max-width: 767px) {
+  .wrapper {
+    display: block;
+  }
+  .list {
+    margin-bottom: 30px;
+  }
+}
