@@ -58,7 +58,7 @@ body {
       position: relative;
     }
     .header h1::after {
-      content: 'by TESHIROGI';
+      content: 'by INO';
       position: absolute;
       left: 174px;
       bottom: -2px;
@@ -273,6 +273,96 @@ body {
   z-index: 200;
 }
 
+/* ============================================================
+   EDITORIAL REDESIGN — site
+   ============================================================ */
+
+:root {
+  --site-100: #e0e7ff;
+  --site-600: #4f46e5;
+  --off-white: #fafaf8;
+}
+body {
+  background: var(--off-white);
+  font-family: 'Inter', 'Noto Sans JP', sans-serif;
+}
+.hero {
+  background: var(--off-white);
+  border-bottom: 1px solid #e8e8e4;
+  padding: 64px 0 52px;
+}
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  width: min(94%, 1240px);
+  margin: 0 auto;
+  align-items: center;
+}
+.hero__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(4rem, 9vw, 8rem);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+}
+.hero__sub {
+  margin-top: 18px;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1rem;
+  line-height: 1.9;
+  color: #555;
+}
+.hero__sub span {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: #999;
+}
+.hero__points {
+  list-style: none;
+  font-family: 'Inter', 'Noto Sans JP', sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: #555;
+}
+.hero__points li {
+  padding-left: 1.4em;
+  text-indent: -1.4em;
+  margin-bottom: 6px;
+}
+.hero__points li::before { content: '— '; color: #ccc; }
+
+/* remove key_visual overlap */
+.web_site { margin-top: 0; }
+
+/* footer */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  text-align: left;
+}
+.journal-progress {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: #999;
+}
+
+@media screen and (max-width: 767px) {
+  .hero { padding: 36px 0 28px; }
+  .hero__inner { grid-template-columns: 1fr; gap: 20px; }
+  .hero__title { font-size: clamp(3rem, 16vw, 5rem); }
+  .hero__right { border-top: 1px solid #e8e8e4; padding-top: 16px; }
+  .footer { flex-direction: column; gap: 8px; padding: 16px 20px; }
+}
+
+/* keep old responsive rules below */
 @media screen and (max-width: 767px) {
   .key_visual {
     padding: 40px 1.4rem 0 2.0rem;

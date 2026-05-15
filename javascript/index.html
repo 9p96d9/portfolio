@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JavaScript | ポートフォリオ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="../assets/js/script.js" defer></script>
 </head>
@@ -31,16 +34,24 @@
 
 <!-- main -->
 <main class="main">
-  <div class="key_visual_js">
-    <div class="copy">
-      <h2>制作ポイント</h2>
-      <ul>
-        <li>JavaScriptの基本アルゴリズムの演習を「コンソール」と「ブラウザ」に表示</li>
-        <li>イベントによるDOM操作をいろいろなバリエーションで記述</li>
-        <li>アニメーションの動きは、jQueryを中心に学習</li>
-      </ul>
-    </div><!-- /.copy -->
-  </div>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__left">
+        <h2 class="hero__title">JavaScript</h2>
+        <p class="hero__sub">インタラクション演習<br><span lang="en">Interactive Archive</span></p>
+      </div>
+      <div class="hero__right">
+        <ul class="hero__points">
+          <li>JavaScriptの基本アルゴリズムの演習を「コンソール」と「ブラウザ」に表示</li>
+          <li>イベントによるDOM操作をいろいろなバリエーションで記述</li>
+          <li>アニメーションの動きは、jQueryを中心に学習</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <div class="wave_wrap">
     <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
     viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
@@ -48,15 +59,14 @@
     <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
     </defs>
     <g class="parallax">
-      <use xlink:href="#gentle-wave" x="40" y="0" fill="rgba(221,223,73,0.3)" />
+      <use xlink:href="#gentle-wave" x="40" y="0" fill="rgba(5,150,105,0.15)" />
       <use xlink:href="#gentle-wave" x="40" y="2" fill="rgba(255,255,255,0.5)" />
-      <use xlink:href="#gentle-wave" x="40" y="4" fill="rgba(221,223,103,0.5)" />
-    <use xlink:href="#gentle-wave" x="40" y="7" fill="#fff" />
+      <use xlink:href="#gentle-wave" x="40" y="4" fill="rgba(16,185,129,0.25)" />
+    <use xlink:href="#gentle-wave" x="40" y="7" fill="#fafaf8" />
     </g>
     </svg>
   </div><!-- /.wave_wrap -->
   <div class="js_content container">
-    <h2 class="js_gif"><img src="img/js_title.gif" alt="JavaScript Works"></h2>
     <ul class="js_wrap">
       <li><a href="dark/index.html">
         <img src="img/dark.webp" alt="ダークモード">
@@ -127,6 +137,7 @@
 <!-- footer -->
 <footer class="footer">
   <p class="footer_copy"><small>&copy; 2025 Webデザインの勉強</small></p>
+  <span class="journal-progress">03 / 04 — javascript</span>
 </footer>
 <!-- /footer -->
 </body>

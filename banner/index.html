@@ -4,10 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Banner | ポートフォリオ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="../assets/css/stage3d.css">
 <script src="../assets/js/script.js" defer></script>
-<script src="../assets/js/stage3d.js" defer></script>
 <script src="js/grouped-rows.js" defer></script>
 </head>
 <body>
@@ -34,46 +36,94 @@
 
 <!-- main -->
 <main class="main">
-  <div class="key_visual_banner">
-    <div class="copy">
-      <h2>制作ポイント</h2>
-      <ul>
-        <li>IllustratorとPhotoshopの習得のためにバナー広告を作成</li>
-        <li>実際に運営されているバナー広告をトレースしながら色彩と書体を学ぶ</li>
-        <li>構図はワイヤーフレムを描き何処に何を配置すればよいかを学ぶ</li>
-      </ul>
-    </div><!-- /.copy -->
-  </div><!-- /.key_visual_banner -->
-  <div class="banner_wrap container">
-  <div class="stage3d" id="stage3d">
-    <div class="world3d" id="world3d">
-      <div class="scene3d" id="scene3d"></div>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__left">
+        <h2 class="hero__title">Banner</h2>
+        <p class="hero__sub">バナー広告アーカイブ<br><span lang="en">Banner Design Archive</span></p>
+      </div>
+      <div class="hero__right">
+        <ul class="hero__points">
+          <li>IllustratorとPhotoshopの習得のためにバナー広告を作成</li>
+          <li>実際に運営されているバナー広告をトレースしながら色彩と書体を学ぶ</li>
+          <li>構図はワイヤーフレムを描き何処に何を配置すればよいかを学ぶ</li>
+        </ul>
+      </div>
     </div>
+  </section>
+
+  <!-- mobile ring indicators -->
+  <div class="ring-indicators" id="ringIndicators">
+    <button class="ring-dot" data-idx="0" aria-label="food"></button>
+    <button class="ring-dot" data-idx="1" aria-label="drink"></button>
+    <button class="ring-dot" data-idx="2" aria-label="life"></button>
+    <button class="ring-dot" data-idx="3" aria-label="other"></button>
   </div>
 
+  <!-- stage area -->
+  <div class="stage-wrap">
+
+    <!-- left: category list -->
+    <aside class="cat-list" id="catList">
+      <span class="cat-list__label">CATEGORIES</span>
+      <ul class="cat-list__items">
+        <li class="cat-list__item" data-cat="food" data-idx="0">
+          <span class="cat-num">01</span><span class="cat-name"> food</span><em>食品</em>
+        </li>
+        <li class="cat-list__item" data-cat="drink" data-idx="1">
+          <span class="cat-num">02</span><span class="cat-name"> drink</span><em>飲料</em>
+        </li>
+        <li class="cat-list__item" data-cat="life" data-idx="2">
+          <span class="cat-num">03</span><span class="cat-name"> life</span><em>生活</em>
+        </li>
+        <li class="cat-list__item" data-cat="other" data-idx="3">
+          <span class="cat-num">04</span><span class="cat-name"> other</span><em>その他</em>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- 3D stage -->
+    <div class="stage3d" id="stage3d">
+      <div class="world3d" id="world3d">
+        <div class="scene3d" id="scene3d"></div>
+      </div>
+    </div>
+
+    <!-- right: now showing -->
+    <div class="now-showing" id="nowShowing">
+      <span class="now-showing__label">NOW SHOWING</span>
+      <div class="now-showing__preview" id="nowPreview"></div>
+      <p class="now-showing__info" id="nowInfo">— / — ／ — ring</p>
+    </div>
+
+  </div><!-- /.stage-wrap -->
+
+  <!-- data source — do not modify -->
   <ul class="content" id="contentid" hidden>
-    <li class="mix cosme"><a href="anessa/index.html"><img src="img/63.jpg" alt=""></a></li>
+    <li class="mix other"><a href="anessa/index.html"><img src="img/63.jpg" alt=""></a></li>
     <li class="mix food"><a href="subway/index.html"><img src="img/32.jpg" alt=""></a></li>
     <li class="mix drink"><a href="banana/index.html"><img src="img/05.jpg" alt=""></a></li>
     <li class="mix drink"><a href="iemon/index.html"><img src="img/25.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="shiseido/index.html"><img src="img/64.jpg" alt=""></a></li>
+    <li class="mix other"><a href="shiseido/index.html"><img src="img/64.jpg" alt=""></a></li>
     <li class="mix drink"><a href="pain/index.html"><img src="img/03.jpg" alt=""></a></li>
-    <li class="mix other"><a href="uniqlo/index.html"><img src="img/83.jpg" alt=""></a></li>
+    <li class="mix life"><a href="uniqlo/index.html"><img src="img/83.jpg" alt=""></a></li>
     <li class="mix food"><a href="bacon/index.html"><img src="img/35.jpg" alt=""></a></li>
-    <li class="mix other"><a href="kiku/index.html"><img src="img/89.jpg" alt=""></a></li>
+    <li class="mix life"><a href="kiku/index.html"><img src="img/89.jpg" alt=""></a></li>
     <li class="mix drink"><a href="chocolate/index.html"><img src="img/01.jpg" alt=""></a></li>
     <li class="mix other"><a href="hisho/index.html"><img src="img/79.jpg" alt=""></a></li>
     <li class="mix drink"><a href="raichi/index.html"><img src="img/26.jpg" alt=""></a></li>
-    <li class="mix other"><a href="actus/index.html"><img src="img/78.jpg" alt=""></a></li>
+    <li class="mix life"><a href="actus/index.html"><img src="img/78.jpg" alt=""></a></li>
     <li class="mix food"><a href="utsuwa/index.html"><img src="img/33.jpg" alt=""></a></li>
     <li class="mix drink"><a href="hokkaido/index.html"><img src="img/12.jpg" alt=""></a></li>
     <li class="mix drink"><a href="session/index.html"><img src="img/13.jpg" alt=""></a></li>
-    <li class="mix other"><a href="crown/index.html"><img src="img/71.jpg" alt=""></a></li>
-    <li class="mix other"><a href="count/index.html"><img src="img/88.jpg" alt=""></a></li>
+    <li class="mix life"><a href="crown/index.html"><img src="img/71.jpg" alt=""></a></li>
+    <li class="mix life"><a href="count/index.html"><img src="img/88.jpg" alt=""></a></li>
     <li class="mix drink"><a href="mutou/index.html"><img src="img/15.jpg" alt=""></a></li>
-    <li class="mix other"><a href="itadaki/index.html"><img src="img/87.jpg" alt=""></a></li>
+    <li class="mix life"><a href="itadaki/index.html"><img src="img/87.jpg" alt=""></a></li>
     <li class="mix food"><a href="natsumi/index.html"><img src="img/39.jpg" alt=""></a></li>
-    <li class="mix other"><a href="yamaguchi.html"><img src="img/80.jpg" alt=""></a></li>
+    <li class="mix life"><a href="yamaguchi.html"><img src="img/80.jpg" alt=""></a></li>
     <li class="mix drink"><a href="calorie/index.html"><img src="img/17.jpg" alt=""></a></li>
     <li class="mix food"><a href="https://ss983049.stars.ne.jp/portfolio/banner/Haagen/index.html"><img src="img/50.jpg" alt=""></a></li>
     <li class="mix drink"><a href="strongtea/index.html"><img src="img/19.jpg" alt=""></a></li>
@@ -81,25 +131,25 @@
     <li class="mix other"><a href="peach/index.html"><img src="img/82.jpg" alt=""></a></li>
     <li class="mix drink"><a href="gogo/index.html"><img src="img/20.jpg" alt=""></a></li>
     <li class="mix drink"><a href="rich/index.html"><img src="img/21.jpg" alt=""></a></li>
-    <li class="mix other"><a href="pop/index.html"><img src="img/77.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="skincare/index.html"><img src="img/62.jpg" alt=""></a></li>
+    <li class="mix life"><a href="pop/index.html"><img src="img/77.jpg" alt=""></a></li>
+    <li class="mix other"><a href="skincare/index.html"><img src="img/62.jpg" alt=""></a></li>
     <li class="mix other"><a href="ethical/index.html"><img src="img/93.jpg" alt=""></a></li>
     <li class="mix drink"><a href="kuronama/index.html"><img src="img/23.jpg" alt=""></a></li>
     <li class="mix other"><a href="dorieru/index.html"><img src="img/92.jpg" alt=""></a></li>
     <li class="mix drink"><a href="boss/index.html"><img src="img/24.jpg" alt=""></a></li>
-    <li class="mix other"><a href="ekinaka/index.html"><img src="img/72.jpg" alt=""></a></li>
+    <li class="mix life"><a href="ekinaka/index.html"><img src="img/72.jpg" alt=""></a></li>
     <li class="mix drink"><a href="lemon/index.html"><img src="img/06.jpg" alt=""></a></li>
     <li class="mix food"><a href="godiva/index.html"><img src="img/38.jpg" alt=""></a></li>
-    <li class="mix other"><a href="logos/index.html"><img src="img/86.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="loccitane/index.html"><img src="img/61.jpg" alt=""></a></li>
+    <li class="mix life"><a href="logos/index.html"><img src="img/86.jpg" alt=""></a></li>
+    <li class="mix other"><a href="loccitane/index.html"><img src="img/61.jpg" alt=""></a></li>
     <li class="mix drink"><a href="harekaze/index.html"><img src="img/27.jpg" alt=""></a></li>
     <li class="mix food"><a href="koikeya/index.html"><img src="img/51.jpg" alt=""></a></li>
     <li class="mix drink"><a href="unkai/index.html"><img src="img/28.jpg" alt=""></a></li>
     <li class="mix food"><a href="komeco/index.html"><img src="img/44.jpg" alt=""></a></li>
     <li class="mix drink"><a href="ototabi/index.html"><img src="img/29.jpg" alt=""></a></li>
-    <li class="mix other"><a href="muji/index.html"><img src="img/95.jpg" alt=""></a></li>
+    <li class="mix life"><a href="muji/index.html"><img src="img/95.jpg" alt=""></a></li>
     <li class="mix food"><a href="brownie/index.html"><img src="img/31.jpg" alt=""></a></li>
-    <li class="mix other"><a href="printemps/index.html"><img src="img/73.jpg" alt=""></a></li>
+    <li class="mix life"><a href="printemps/index.html"><img src="img/73.jpg" alt=""></a></li>
     <li class="mix other"><a href="top5/index.html"><img src="img/94.jpg" alt=""></a></li>
     <li class="mix food"><a href="butter/index.html"><img src="img/34.jpg" alt=""></a></li>
     <li class="mix drink"><a href="cafeole/index.html"><img src="img/08.jpg" alt=""></a></li>
@@ -107,55 +157,56 @@
     <li class="mix food"><a href="unagi/index.html"><img src="img/36.jpg" alt=""></a></li>
     <li class="mix drink"><a href="purazuma/index.html"><img src="img/10.jpg" alt=""></a></li>
     <li class="mix food"><a href="soyjoy/index.html"><img src="img/37.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="nibea/index.html"><img src="img/65.jpg" alt=""></a></li>
-    <li class="mix other"><a href="rail/index.html"><img src="img/74.jpg" alt=""></a></li>
+    <li class="mix other"><a href="nibea/index.html"><img src="img/65.jpg" alt=""></a></li>
+    <li class="mix life"><a href="rail/index.html"><img src="img/74.jpg" alt=""></a></li>
     <li class="mix food"><a href="zunda/index.html"><img src="img/40.jpg" alt=""></a></li>
     <li class="mix drink"><a href="suika/index.html"><img src="img/04.jpg" alt=""></a></li>
-    <li class="mix other"><a href="indo/index.html"><img src="img/96.jpg" alt=""></a></li>
+    <li class="mix life"><a href="indo/index.html"><img src="img/96.jpg" alt=""></a></li>
     <li class="mix food"><a href="mow/index.html"><img src="img/43.jpg" alt=""></a></li>
     <li class="mix drink"><a href="oolong/index.html"><img src="img/22.jpg" alt=""></a></li>
-    <li class="mix other"><a href="cheki/index.html"><img src="img/75.jpg" alt=""></a></li>
+    <li class="mix life"><a href="cheki/index.html"><img src="img/75.jpg" alt=""></a></li>
     <li class="mix food"><a href="gift/index.html"><img src="img/45.jpg" alt=""></a></li>
-    <li class="mix other"><a href="seibu/index.html"><img src="img/90.jpg" alt=""></a></li>
+    <li class="mix life"><a href="seibu/index.html"><img src="img/90.jpg" alt=""></a></li>
     <li class="mix food"><a href="pino/index.html"><img src="img/46.jpg" alt=""></a></li>
-    <li class="mix other"><a href="lalaport/index.html"><img src="img/91.jpg" alt=""></a></li>
+    <li class="mix life"><a href="lalaport/index.html"><img src="img/91.jpg" alt=""></a></li>
     <li class="mix drink"><a href="famima_cafe/index.html"><img src="img/11.jpg" alt=""></a></li>
     <li class="mix other"><a href="suimin/index.html"><img src="img/97.jpg" alt=""></a></li>
     <li class="mix food"><a href="pan/index.html"><img src="img/47.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="lactiful/index.html"><img src="img/66.jpg" alt=""></a></li>
-    <li class="mix other"><a href="yellow/index.html"><img src="img/98.jpg" alt=""></a></li>
+    <li class="mix other"><a href="lactiful/index.html"><img src="img/66.jpg" alt=""></a></li>
+    <li class="mix life"><a href="yellow/index.html"><img src="img/98.jpg" alt=""></a></li>
     <li class="mix food"><a href="ebi/index.html"><img src="img/48.jpg" alt=""></a></li>
     <li class="mix drink"><a href="tanrei/index.html"><img src="img/18.jpg" alt=""></a></li>
     <li class="mix drink"><a href="kanpai/index.html"><img src="img/85.jpg" alt=""></a></li>
     <li class="mix food"><a href="donut/index.html"><img src="img/49.jpg" alt=""></a></li>
     <li class="mix drink"><a href="yakiimo/index.html"><img src="img/02.jpg" alt=""></a></li>
     <li class="mix food"><a href="gourmet/index.html"><img src="img/52.jpg" alt=""></a></li>
-    <li class="mix other"><a href="santa/index.html"><img src="img/81.jpg" alt=""></a></li>
+    <li class="mix life"><a href="santa/index.html"><img src="img/81.jpg" alt=""></a></li>
     <li class="mix drink"><a href="beerbole/index.html"><img src="img/16.jpg" alt=""></a></li>
-    <li class="mix other"><a href="hongkong/index.html"><img src="img/99.jpg" alt=""></a></li>
+    <li class="mix life"><a href="hongkong/index.html"><img src="img/99.jpg" alt=""></a></li>
     <li class="mix food"><a href="shiroi/index.html"><img src="img/53.jpg" alt=""></a></li>
     <li class="mix drink"><a href="toroppu/index.html"><img src="img/14.jpg" alt=""></a></li>
-    <li class="mix other"><a href="parukuro/index.html"><img src="img/84.jpg" alt=""></a></li>
+    <li class="mix life"><a href="parukuro/index.html"><img src="img/84.jpg" alt=""></a></li>
     <li class="mix food"><a href="ichigo/index.html"><img src="img/54.jpg" alt=""></a></li>
-    <li class="mix other"><a href="hebel/index.html"><img src="img/76.jpg" alt=""></a></li>
+    <li class="mix life"><a href="hebel/index.html"><img src="img/76.jpg" alt=""></a></li>
     <li class="mix drink"><a href="tohoku/index.html"><img src="img/09.jpg" alt=""></a></li>
     <li class="mix food"><a href="aki/index.html"><img src="img/41.jpg" alt=""></a></li>
-    <li class="mix other"><a href="logo/index.html"><img src="img/logos.jpg" alt=""></a></li>
-    <li class="mix other"><a href="yakan/index.html"><img src="img/101.jpg" alt=""></a></li>
+    <li class="mix life"><a href="logo/index.html"><img src="img/logos.jpg" alt=""></a></li>
+    <li class="mix life"><a href="yakan/index.html"><img src="img/101.jpg" alt=""></a></li>
 
-    <li class="mix cosme"><a href="zeitaku/index.html"><img src="img/111.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="shinto/index.html"><img src="img/112.jpg" alt=""></a></li>
-    <li class="mix cosme"><a href="danryoku/index.html"><img src="img/113.jpg" alt=""></a></li>
+    <li class="mix other"><a href="zeitaku/index.html"><img src="img/111.jpg" alt=""></a></li>
+    <li class="mix other"><a href="shinto/index.html"><img src="img/112.jpg" alt=""></a></li>
+    <li class="mix other"><a href="danryoku/index.html"><img src="img/113.jpg" alt=""></a></li>
 
   </ul>
-</div><!-- /.container -->
+
 </main>
-<!-- main -->
+<!-- /main -->
 
 <!-- footer -->
 <footer class="footer">
   <p class="footer_copy"><small>&copy; 2025 Webデザインの勉強</small></p>
+  <span class="journal-progress">02 / 04 — banner</span>
 </footer>
-<!-- /footer --> 
+<!-- /footer -->
 </body>
 </html>

@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Other | ポートフォリオ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="../assets/js/script.js" defer></script>
 </head>
@@ -31,18 +34,25 @@
 
 <!-- main -->
 <main class="main">
-  <div class="key_visual_other">
-    <div class="copy">
-      <h2>制作ポイント</h2>
-      <ul>
-        <li>ローカルにデータベース作成後、PHPでデータベースにフォームから値を挿入・取得の練習</li>
-        <li>自作フォームとGoogleフォームを連携</li>
-        <li>WordPressサイトを作成、記事を更新することで上位表示を実践</li>
-      </ul>
-    </div><!-- /.copy -->
-  </div>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__left">
+        <h2 class="hero__title">Other</h2>
+        <p class="hero__sub">WordPress &amp; PHP 演習<br><span lang="en">Other Works Archive</span></p>
+      </div>
+      <div class="hero__right">
+        <ul class="hero__points">
+          <li>ローカルにデータベース作成後、PHPでデータベースにフォームから値を挿入・取得の練習</li>
+          <li>自作フォームとGoogleフォームを連携</li>
+          <li>WordPressサイトを作成、記事を更新することで上位表示を実践</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <div class="wp_wrap container">
-    <h2 class="wp_gif"><img src="img/wp.gif" alt="WordPress & PHP"></h2>
     <ul class="other">
       <li><a href="http://webizm68.pigboat.jp" target="_blank">
         <img src="img/site_kit.webp" alt="Google GA4">
@@ -60,6 +70,7 @@
 <!-- footer -->
 <footer class="footer">
   <p class="footer_copy"><small>&copy; 2025 Webデザインの勉強</small></p>
+  <span class="journal-progress">04 / 04 — other</span>
 </footer>
 <!-- /footer -->
 </body>

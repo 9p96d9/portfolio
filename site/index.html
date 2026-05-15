@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Web Site | ポートフォリオ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="../assets/js/script.js" defer></script>
 </head>
@@ -31,19 +34,26 @@
 
 <!-- main -->
 <main class="main">
-  <div class="key_visual">
-    <div class="copy">
-      <h2>制作ポイント</h2>
-      <ul>
-        <li>架空のカメラマンが撮影した写真を使用する、というコンセプトでサイト作成</li>
-        <li>ルールを作成しその基準に則ってコーディング</li>
-        <li>レイアウトは、display: gid; で指定</li>
-        <li>PC用のレイアウトから初めて、その後モバイル用の設定を指定</li>
-      </ul>
-    </div><!-- /.copy -->
-  </div><!-- /.key_visual -->
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__left">
+        <h2 class="hero__title">Web Site</h2>
+        <p class="hero__sub">ウェブサイト制作アーカイブ<br><span lang="en">Web Design Archive</span></p>
+      </div>
+      <div class="hero__right">
+        <ul class="hero__points">
+          <li>架空のカメラマンが撮影した写真を使用する、というコンセプトでサイト作成</li>
+          <li>ルールを作成しその基準に則ってコーディング</li>
+          <li>レイアウトは、display: grid; で指定</li>
+          <li>PC用のレイアウトから初めて、その後モバイル用の設定を指定</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <div class="container">
-    <h2><img src="img/web.gif" alt="Web Site"></h2>
     <ul class="web_site">
       <li><a href="rule/index.html">
         <img src="img/rule.webp" alt="コーディングルール">
@@ -141,6 +151,7 @@
 <!-- footer -->
 <footer class="footer">
   <p class="footer_copy"><small>&copy; 2025 Webデザインの勉強</small></p>
+  <span class="journal-progress">01 / 04 — site</span>
 </footer>
 <!-- /footer -->
 </body>
